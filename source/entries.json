@@ -71,10 +71,10 @@
     "art": "a sun arc and crescent over a city and two bilingual timetable cards"
   },
   {
-    "id": "rea", "group": "Skills", "title": "Reverse Engineer Anything",
-    "summary": "An existing third-party skill we installed for studying shipped software.",
-    "features": ["Workflows for packaged apps and binaries", "Trace features across code and observed behavior", "Compare changes across software releases", "Analysis engines and runtime tools are separate dependencies"],
-    "artifact": "reverse-engineer-anything",
-    "art": "an exploded view of an abstract application package with code layers and a magnifying loupe"
+    "id": "ultimate-ui-ux-guideline", "group": "Skills", "title": "Ultimate UI/UX Guideline",
+    "summary": "A Codex skill by prp-e for designing, reviewing, and refining interfaces across web, mobile, and desktop.",
+    "features": ["Product-focused visual direction and scope", "Design systems and searchable design guidance", "Responsive layouts and Apple-platform conventions", "Accessibility, interaction states, and frontend polish", "Targeted reviews for layout, usability, and edge cases"],
+    "artifact": "ultimate-ui-ux-guideline",
+    "art": "glass design-system tiles, desktop and mobile layouts, a focus ring, and color swatches"
   }
 ]
