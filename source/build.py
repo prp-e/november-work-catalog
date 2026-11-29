@@ -63,7 +63,7 @@ def make_page(entry, art, fonts):
 def card(entry):
     ident, title = (ESC(entry[key]) for key in ("id", "title"))
     feature_list = "\n".join(f"              <li>{ESC(item)}</li>" for item in entry["features"])
-    image = f"pages/{ident}.jpg"
+    image = f"pages/{ident}.jpg?v=2"
     actions = f'<a href="{image}" download>Download image</a>'
     if entry.get("link"):
         actions += f' <a href="{ESC(entry["link"])}">{ESC(entry["label"])}</a>'
