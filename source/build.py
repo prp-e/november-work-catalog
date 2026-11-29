@@ -56,7 +56,7 @@ def make_page(entry, art, fonts):
         y = draw_wrapped(draw, item, (105, y), 1005, feature, cream, 40) + 19
     assert y <= 1410, entry["id"]
     draw.line((70, 1417, 1130, 1417), fill=rule, width=2)
-    draw.text((72, 1443), "NOVEMBER WORK CATALOG", font=small, fill=muted, anchor="lt")
+    draw.text((72, 1443), "PROJECT CATALOG", font=small, fill=muted, anchor="lt")
     canvas.save(ROOT / "pages" / f'{entry["id"]}.jpg', quality=91, optimize=True)
 
 
@@ -105,13 +105,13 @@ def make_index():
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An illustrated catalog of web apps, PDF projects, and Codex skills from November 2026.">
-  <title>November Work Catalog</title>
+  <title>Project Catalog</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
   <header>
     <p>November 2026</p>
-    <h1>Work catalog</h1>
+    <h1>Project Catalog</h1>
     <p>Illustrated entries covering the browser apps, PDFs, and Codex skills from our November work.</p>
   </header>
   <nav aria-label="Catalog sections">
