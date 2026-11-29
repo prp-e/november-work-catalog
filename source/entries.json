@@ -1,0 +1,87 @@
+[
+  {
+    "id": "owqat", "group": "Web apps", "title": "Owqat",
+    "summary": "A multilingual browser app for finding daily prayer times by city.",
+    "features": ["City picker and map for finding a location", "Prayer times with sunrise and sunset", "Local time-zone controls and three calendar dates", "Urdu support and localized city names", "Adhan audio with four reciter choices"],
+    "link": "https://prp-e.github.io/owqat/", "label": "Open Owqat",
+    "art": "a crescent and city skyline with an abstract prayer-times phone display"
+  },
+  {
+    "id": "backgomoon", "group": "Web apps", "title": "Backgomoon",
+    "summary": "A Persian-language backgammon tutorial that teaches rules during a match.",
+    "features": ["Playable board with animated dice", "Guided match against a computer opponent", "Teaching positions set up by fixed rolls", "Lessons on hitting, re-entry, doubles, and bearing off", "Rule cards appear when a move can be tried"],
+    "link": "https://prp-e.github.io/backgommon-tutorial/", "label": "Play Backgomoon",
+    "art": "a Persian backgammon board with ivory and cobalt checkers and two dice"
+  },
+  {
+    "id": "vegas-blackjack", "group": "Web apps", "title": "Vegas-style Blackjack",
+    "summary": "The first standalone blackjack game from the November work.",
+    "features": ["One player against a computer dealer", "Card artwork on a casino-style table", "HTML, CSS, and JavaScript in one browser file", "Play without bets or an account"],
+    "artifact": "blackjack.html",
+    "art": "a green felt blackjack table with a single player hand and a dealer hand"
+  },
+  {
+    "id": "blackjack-table", "group": "Web apps", "title": "Blackjack Table",
+    "summary": "A playable blackjack tutorial with four seats and play-money betting.",
+    "features": ["One human seat and three computer players", "Computer dealer and illustrated cards", "Play-money bets and individual chip balances", "Net payout shown for each seat", "Source repository and downloadable game package"],
+    "link": "https://github.com/prp-e/blackjack-table", "label": "View repository",
+    "art": "a circular teal blackjack table with four distinct chip positions and cards"
+  },
+  {
+    "id": "go-for-rubyists", "group": "PDFs", "title": "Go for rubyists",
+    "summary": "A saved PDF copy of the Go for rubyists material from the GitHub lookup.",
+    "features": ["Go material aimed at Ruby developers", "Saved as a standalone PDF", "Portable copy for offline reading"],
+    "artifact": "go-for-rubyists.pdf",
+    "art": "a Ruby gemstone transitioning graphically into Go language brackets and a book"
+  },
+  {
+    "id": "owqat-catalog", "group": "PDFs", "title": "Owqat Feature Catalog",
+    "summary": "An illustrated walkthrough of the live Owqat app on a mobile viewport.",
+    "features": ["iPhone 18 Pro Max viewport captures", "City picker, map, and time-zone controls", "Language selection and Persian light mode", "Prayer cards and Adhan audio controls", "Companion screenshot archive and two posters"],
+    "artifact": "Owqat Feature Catalog.pdf",
+    "link": "https://prp-e.github.io/owqat/", "label": "Open the app documented here",
+    "art": "a stack of prayer app feature catalog sheets with map, language and clock graphics"
+  },
+  {
+    "id": "roshan-skin", "group": "PDFs", "title": "Roshan Skin Pitch Decks",
+    "summary": "A pitch collection developed alongside research into AI for skin care.",
+    "features": ["Main Roshan Skin pitch deck", "Separate clinic and investor editions", "Vegas and keynote presentation editions", "Five PDF versions in total", "Companion browser deck and ZIP package"],
+    "artifact": "roshan-skin-pitch.pdf and four editions",
+    "art": "five layered pitch-deck sheets with abstract skin imaging and violet diagrams"
+  },
+  {
+    "id": "beep", "group": "Skills", "title": "Codex Usage Chart",
+    "summary": "A Codex skill that makes a personalized usage chart when you send beep.",
+    "features": ["Fetches live five-hour and weekly usage", "Shows percentages and local reset times", "Uses a Matrix-inspired striped-bar design", "Produces a PNG chart for the current chat"],
+    "artifact": "codex-usage-chart",
+    "art": "two glowing green usage meter bars against ink black"
+  },
+  {
+    "id": "boop", "group": "Skills", "title": "Token Tracking",
+    "summary": "A Codex skill that reports cumulative token use when you send boop.",
+    "features": ["Reads the active chat’s recorded usage", "Reports input and output counts separately", "Uses cumulative counts from the latest logged event", "Works with the boop shortcut or skill invocation"],
+    "artifact": "boop",
+    "art": "a cobalt terminal with two horizontal streams of tokens converging into two counters"
+  },
+  {
+    "id": "codex-chand", "group": "Skills", "title": "Codex Chand",
+    "summary": "A bilingual Codex skill for market quotes and dashboards.",
+    "features": ["Individual quotes and a full market dashboard", "Currencies, crypto, metals, energy, and equities", "English and Persian display", "Iranian market prices and currency conversions", "Public repository with setup notes and examples"],
+    "link": "https://github.com/prp-e/codex-chand", "label": "View skill repository",
+    "art": "a bilingual financial terminal with gold coin and abstract market charts"
+  },
+  {
+    "id": "owqat-skill", "group": "Skills", "title": "Owqat Skill",
+    "summary": "A reusable Codex skill for current prayer information in a named city.",
+    "features": ["Daily prayer times, sunrise, and sunset", "Gregorian, Solar Hijri, and lunar Hijri dates", "English and Persian tables", "Bilingual HTML cards for sharing"],
+    "artifact": "owqat-skill",
+    "art": "a sun arc and crescent over a city and two bilingual timetable cards"
+  },
+  {
+    "id": "rea", "group": "Skills", "title": "Reverse Engineer Anything",
+    "summary": "An existing third-party skill we installed for studying shipped software.",
+    "features": ["Workflows for packaged apps and binaries", "Trace features across code and observed behavior", "Compare changes across software releases", "Analysis engines and runtime tools are separate dependencies"],
+    "artifact": "reverse-engineer-anything",
+    "art": "an exploded view of an abstract application package with code layers and a magnifying loupe"
+  }
+]
