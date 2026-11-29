@@ -104,7 +104,7 @@ def make_index():
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An illustrated catalog of 12 web apps, PDF projects, and Codex skills from November 2026.">
+  <meta name="description" content="An illustrated catalog of web apps, PDF projects, and Codex skills from November 2026.">
   <title>November Work Catalog</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -112,7 +112,7 @@ def make_index():
   <header>
     <p>November 2026</p>
     <h1>Work catalog</h1>
-    <p>Twelve illustrated entries covering the browser apps, PDFs, and Codex skills from our November work.</p>
+    <p>Illustrated entries covering the browser apps, PDFs, and Codex skills from our November work.</p>
   </header>
   <nav aria-label="Catalog sections">
     <ul>

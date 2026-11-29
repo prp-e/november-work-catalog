@@ -43,13 +43,6 @@
     "art": "a stack of prayer app feature catalog sheets with map, language and clock graphics"
   },
   {
-    "id": "roshan-skin", "group": "PDFs", "title": "Roshan Skin Pitch Decks",
-    "summary": "A pitch collection developed alongside research into AI for skin care.",
-    "features": ["Main Roshan Skin pitch deck", "Separate clinic and investor editions", "Vegas and keynote presentation editions", "Five PDF versions in total", "Companion browser deck and ZIP package"],
-    "artifact": "roshan-skin-pitch.pdf and four editions",
-    "art": "five layered pitch-deck sheets with abstract skin imaging and violet diagrams"
-  },
-  {
     "id": "beep", "group": "Skills", "title": "Codex Usage Chart",
     "summary": "A Codex skill that makes a personalized usage chart when you send beep.",
     "features": ["Fetches live five-hour and weekly usage", "Shows percentages and local reset times", "Uses a Matrix-inspired striped-bar design", "Produces a PNG chart for the current chat"],

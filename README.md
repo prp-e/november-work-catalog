@@ -1,6 +1,6 @@
 # November Work Catalog
 
-Twelve illustrated project pages from November 2026, covering web apps, PDFs, and Codex skills. GitHub Pages serves the full catalog from one static index. Each image opens at full size and has a matching text feature list on the site.
+Eleven illustrated project pages from November 2026, covering web apps, PDFs, and Codex skills. GitHub Pages serves the full catalog from one static index. Each image opens at full size and has a matching text feature list on the site.
 
 Open `index.html` to browse a local copy. No server or build step is needed for the published files.
 
