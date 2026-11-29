@@ -9,7 +9,6 @@ body { margin: 0 auto; max-width: 1080px; padding: 0 clamp(18px, 5vw, 60px) 3rem
 a { color: #e5bf82; text-underline-offset: .2em; }
 a:focus-visible { outline: 2px solid #acd1ff; outline-offset: 5px; }
 header { padding: clamp(3.5rem, 10vw, 7rem) 0 2.2rem; border-bottom: 1px solid #414a5d; }
-header p:first-child { color: #e5bf82; letter-spacing: .12em; text-transform: uppercase; font-size: .875rem; }
 h1, h2, h3 { font-family: Georgia, serif; font-weight: 400; line-height: 1.1; }
 h1 { margin: .3em 0; font-size: clamp(3rem, 8vw, 6.5rem); letter-spacing: -.065em; }
 h2 { font-size: clamp(2.2rem, 5vw, 4rem); margin: 0 0 1.5rem; }
